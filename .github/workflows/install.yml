@@ -15,4 +15,5 @@ jobs:
       - name: Checkout repository
         uses: actions/checkout@v4
 
-      - run: ./echo.sh
+      - name: Display custom message
+        run: echo "echo modifié"
